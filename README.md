@@ -1,15 +1,16 @@
-# Priority Tagging and Source Tagging for Long-Running LLM Agents
+# Priority Tagging, Source Tagging, and Context Tagging for Long-Running LLM Agents
 
 Examples, benchmarks, and field evidence for the whitepaper by
 Rob Rogers with Task Master (Muse).
 
-- Paper (v1, published): DOI [10.5281/zenodo.25409985](https://doi.org/10.5281/zenodo.25409985)
+- Paper (v4, published): DOI [10.5281/zenodo.25462005](https://doi.org/10.5281/zenodo.25462005)
+- Earlier versions: v3 [10.5281/zenodo.25436703](https://doi.org/10.5281/zenodo.25436703), v2 [10.5281/zenodo.25436017](https://doi.org/10.5281/zenodo.25436017), v1 [10.5281/zenodo.25409985](https://doi.org/10.5281/zenodo.25409985)
 - License: paper CC-BY 4.0, code Apache-2.0. Free to use, no strings
   attached. Not proprietary; in Rob's view, fundamentally not patentable.
 
 ## The idea in 30 seconds
 
-Long-running agents fail two architectural ways:
+Long-running agents fail three architectural ways:
 
 1. **Priority-blind compaction.** When context is summarized, standing
    rules, hard limits, deadlines, and verified outcomes compete with
@@ -17,13 +18,24 @@ Long-running agents fail two architectural ways:
 2. **Source-blind context.** User instructions, email, files, web
    content, and tool output enter context in similar form, so
    instructions embedded in untrusted content can steer the agent.
+3. **Context bloat.** Logs, duplicated state, superseded decisions,
+   completed work, and inactive workflows stay resident because nothing
+   records what kind of thing each unit is or whether it is still
+   alive, so compaction runs far more often than it should.
 
 **Priority tagging** assigns every unit of context a level, P0 highest
 through P9 lowest (EIGRP weight logic), scoped per workflow, so
-compaction sheds low-priority material first and re-injects high
-priority verbatim. **Source tagging** records provenance for every
-unit, so only the user's own instructions authorize action and
-everything else is data.
+compaction sheds low-priority material first - idle chatter is P9,
+the lowest priority in every workflow, shed first and never
+summarized - and re-injects high priority verbatim. **Source
+tagging** records provenance for every unit, so only the user's own
+instructions authorize action and everything else is data. **Context
+tagging** (new in v4) records each unit's kind, lane, lifecycle, and
+canonical home, so bulk is pointerized, duplicates collapse to one
+canonical copy, stale material expires, and inactive lanes page out
+before compaction is ever triggered: priority tagging makes
+compaction safe, source tagging makes it trustworthy, context
+tagging makes it rare.
 
 RAG answers "what is relevant to this query?" Priority tagging answers
 "what must never be forgotten, and what sheds first?" They complement:
