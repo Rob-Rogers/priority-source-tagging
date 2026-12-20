@@ -119,3 +119,18 @@ conclude in one of four distinct outcomes. Without priority prompting
 there was no way to ensure long conversations reliably behaved and
 still concluded correctly; with it, she could chat for days, obeyed
 game logic, and reliably generated quality output.
+
+## Reference implementation
+
+`reference/context_tagging.py` is a small, stdlib-only Python
+implementation of the v4 architecture: write-time priority, source,
+and context tagging, idle chatter pinned at P9, a tagged store,
+context assembler, and compactor with audit log. Run the generic
+use case with `python3 reference/context_tagging.py` and the
+self-tests with `python3 reference/context_tagging.py --selftest`.
+
+
+
+
+
+
