@@ -5,14 +5,14 @@
 <meta name="citation_author" content="Rob Rogers">
 <meta name="citation_author" content="Task Master (Muse)">
 <meta name="citation_publication_date" content="2026/12/20">
-<meta name="citation_doi" content="10.5281/zenodo.25462005">
-<meta name="citation_pdf_url" content="https://rob-rogers.github.io/priority-source-tagging/paper/priority-source-tagging-paper-v4-2026-12-20.pdf">
+<meta name="citation_doi" content="10.5281/zenodo.25470934">
+<meta name="citation_pdf_url" content="https://rob-rogers.github.io/priority-source-tagging/paper/priority-source-tagging-paper-v5-2026-12-20.pdf">
 <meta name="description" content="Long-running LLM agents fail in three recurring, architectural ways: context compaction is priority-blind, agents cannot reliably distinguish user instructions from untrusted content, and resident context bloats with logs, duplicates, stale material, and inactive workflows. Priority tagging (per-workflow P0-P9, idle chatter explicitly P9) makes compaction safe, source tagging makes it trustworthy, and context tagging - kind, lane, lifecycle, and canonical home on every unit - makes it rare.">
 </head><body>
 <h1>Priority Tagging, Source Tagging, and Context Tagging for Long-Running LLM Agents</h1>
-<p>Rob Rogers with Task Master (Muse), December 20, 2026. Version 4.</p>
-<p>Long-running LLM agents fail in three recurring, architectural ways: context compaction is priority-blind, dropping standing rules and hard limits; agents cannot reliably distinguish user instructions from email, files, web content, and tool output, so embedded instructions can steer them; and resident context bloats with logs, duplicates, stale material, and inactive workflows, making compaction frequent and lossy. This paper proposes priority tagging (per-workflow P0-P9, idle chatter explicitly P9, the lowest priority in every workflow), source tagging (provenance on every unit; only the user authorizes action), and context tagging (kind, lane, lifecycle, and canonical home on every unit, so bulk is pointerized, duplicates collapse, stale material expires, and inactive lanes page out before summarization is ever triggered), enforced in the think loop and compactor, with two-model benchmark results and a generic worked use case.</p>
-<p><a href="paper/priority-source-tagging-paper-v4-2026-12-20.pdf">Full text PDF</a> |
-<a href="https://doi.org/10.5281/zenodo.25462005">DOI 10.5281/zenodo.25462005 (Zenodo, CC-BY 4.0)</a> |
+<p>Rob Rogers with Task Master (Muse), December 20, 2026. Version 5.</p>
+<p>Long-running LLM agents fail in three recurring, architectural ways: context compaction is priority-blind, dropping standing rules and hard limits; agents cannot reliably distinguish user instructions from email, files, web content, and tool output, so embedded instructions can steer them; and resident context bloats with logs, duplicates, stale material, and inactive workflows, making compaction frequent and lossy. This paper proposes priority tagging (per-workflow P0-P9, idle chatter explicitly P9, the lowest priority in every workflow), source tagging (provenance on every unit; only the user authorizes action), and context tagging (kind, lane, lifecycle, and canonical home on every unit, so bulk is pointerized, duplicates collapse, stale material expires, and inactive lanes page out before summarization is ever triggered), enforced in the think loop and compactor, with two-model benchmark results, a generic worked use case, dynamic per-question re-tagging, attachment distrust at ingestion, and the automatic tagger measured on small local models (held-out: 75.0% exact priority, 87.5% within one level, zero dangerous demotions on Gemma 2 9B). Version 5 expands the explanations throughout and supersedes Version 4.</p>
+<p><a href="paper/priority-source-tagging-paper-v5-2026-12-20.pdf">Full text PDF</a> |
+<a href="https://doi.org/10.5281/zenodo.25470934">DOI 10.5281/zenodo.25470934 (Zenodo, CC-BY 4.0)</a> |
 <a href="https://github.com/Rob-Rogers/priority-source-tagging">Code and benchmarks (Apache-2.0)</a></p>
 </body></html>

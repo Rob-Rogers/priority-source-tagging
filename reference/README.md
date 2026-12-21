@@ -3,7 +3,7 @@
 A small, stdlib-only Python implementation of the architecture in
 "Priority Tagging, Source Tagging, and Context Tagging for
 Long-Running LLM Agents" (Rogers with Task Master, 2026),
-DOI [10.5281/zenodo.25462005](https://doi.org/10.5281/zenodo.25462005).
+DOI [10.5281/zenodo.25470934](https://doi.org/10.5281/zenodo.25470934).
 Apache-2.0, same as the rest of the code in this repo.
 
 It implements, in miniature:

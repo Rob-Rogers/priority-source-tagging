@@ -3,8 +3,8 @@
 Examples, benchmarks, and field evidence for the whitepaper by
 Rob Rogers with Task Master (Muse).
 
-- Paper (v4, published): DOI [10.5281/zenodo.25462005](https://doi.org/10.5281/zenodo.25462005)
-- Earlier versions: v3 [10.5281/zenodo.25436703](https://doi.org/10.5281/zenodo.25436703), v2 [10.5281/zenodo.25436017](https://doi.org/10.5281/zenodo.25436017), v1 [10.5281/zenodo.25409985](https://doi.org/10.5281/zenodo.25409985)
+- Paper (v5, published): DOI [10.5281/zenodo.25470934](https://doi.org/10.5281/zenodo.25470934)
+- Earlier versions: concept DOI [10.5281/zenodo.25409984](https://doi.org/10.5281/zenodo.25409984) (all versions)
 - License: paper CC-BY 4.0, code Apache-2.0. Free to use, no strings
   attached. Not proprietary; in Rob's view, fundamentally not patentable.
 
@@ -104,10 +104,11 @@ is disclosed as selected, not presented as a neutral sample.
 
 ## Contents
 
-- `paper/` - whitepaper drafts (v1 as published, v2 with field evidence)
+- `paper/` - whitepaper v5 text and PDF (supersedes v4)
 - `examples/benchmark.py` - standalone reproducible benchmark
 - `examples/flanigan-sample-prompt.txt` - simplified 4-level NPC example
-- `results/` - benchmark result summaries
+- `reference/` - reference implementation (see below)
+- `charts/` - result charts used in the paper and this README
 
 ## Origin
 
@@ -123,7 +124,7 @@ game logic, and reliably generated quality output.
 ## Reference implementation
 
 `reference/context_tagging.py` is a small, stdlib-only Python
-implementation of the v4 architecture: write-time priority, source,
+implementation of the v5 architecture: write-time priority, source,
 and context tagging, idle chatter pinned at P9, a tagged store,
 context assembler, and compactor with audit log. Run the generic
 use case with `python3 reference/context_tagging.py` and the
